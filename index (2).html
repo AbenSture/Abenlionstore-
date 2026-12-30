@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>abenlionstore – Jual Beli Akun Game</title>
+<style>
+:root{--bg:#eef5fb;--card:#fbfdff;--ink:#1f3347;--mut:#546b80;--line:#d3e3f0;--soft:#d6e9f8;--brand:#2f6f9f;--btn:#a9d2f0;--on:#143049;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#111c27;--card:#182635;--ink:#e6f0f8;--mut:#a3b8ca;--line:#2b4053;--soft:#1d3143;--brand:#9bc9ea;--btn:#a9d2f0;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif;padding-bottom:64px}
+.wrap{max-width:960px;margin:auto;padding:0 16px}
+a{color:var(--brand)}
+.top{position:sticky;top:0;z-index:2;background:var(--card);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.logo{font-weight:800;font-size:1.15rem}
+.hero{background:var(--soft);border-radius:18px;padding:28px 20px;margin-top:16px}
+h1{font-size:clamp(1.7rem,7vw,2.6rem);line-height:1.2;margin-bottom:8px}
+h2{margin:36px 0 12px;font-size:1.35rem}
+section{scroll-margin-top:64px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.btn{display:inline-block;text-align:center;background:var(--btn);color:var(--on,#143049);font:700 .95rem system-ui,sans-serif;padding:10px 18px;border:0;border-radius:10px;text-decoration:none;cursor:pointer}
+.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+input,select,textarea{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);width:100%}
+.filter{display:grid;gap:8px;margin-bottom:14px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.item,.box,details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.item{display:flex;flex-direction:column;gap:6px}
+.item p,.mut{color:var(--mut)}
+.foto{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}
+.foto img{width:100%;flex:0 0 100%;border-radius:10px;scroll-snap-align:start}
+.price{font-size:1.3rem;font-weight:800;color:var(--brand);margin-top:auto}
+.sold{opacity:.55}
+.steps{padding:0;list-style-position:inside;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+details{margin-bottom:8px}
+summary{font-weight:700;cursor:pointer}
+form{display:grid;gap:10px;max-width:480px}
+footer{margin-top:40px;padding:24px 0;border-top:1px solid var(--line);color:var(--mut)}
+.bar{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:var(--card);border-top:1px solid var(--line);padding:14px}
+.bar a{text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span class="logo">abenlionstore</span><a class="btn" href="https://wa.me/6282132289507">Chat admin</a></div></div>
+<main class="wrap">
+<div class="hero"><h1>Jual beli akun game</h1><p>Cari akun yang cocok, atau tawarkan akunmu. Semua lewat chat admin.</p>
+<div class="row"><a class="btn" href="#akun">Cari akun</a><a class="btn alt" href="#jual">Jual akun</a></div></div>
+<section id="akun">
+<h2>Akun tersedia</h2>
+<div class="filter">
+<input id="cari" placeholder="Cari rank, skin, hero…" aria-label="Cari akun">
+<select id="game" aria-label="Pilih game"><option value="">Semua game</option></select>
+<select id="urut" aria-label="Urutkan"><option value="">Urutan awal</option><option value="1">Harga termurah</option><option value="-1">Harga termahal</option></select>
+</div>
+<div class="grid" id="list"></div>
+
+</section>
+<h2>Cara beli</h2>
+<ol class="steps">
+<li class="box">Tekan “Beli lewat WhatsApp” pada akun yang dipilih.</li>
+<li class="box">Cek detail akun bersama admin dan sepakati cara bayar.</li>
+<li class="box">Setelah akun diterima, segera ganti password, email, dan aktifkan verifikasi 2 langkah.</li>
+</ol>
+
+<section id="jual">
+<h2>Jual akunmu</h2>
+<form id="form">
+<input id="jg" required placeholder="Nama game" aria-label="Nama game">
+<textarea id="jd" required rows="3" placeholder="Rank, skin, level" aria-label="Detail akun"></textarea>
+<input id="jh" required type="number" min="0" placeholder="Harga (Rp)" aria-label="Harga">
+<button class="btn">Tawarkan lewat WhatsApp</button>
+<p>Jangan kirim password atau kode OTP di sini.</p>
+</form>
+</section>
+<h2>Pertanyaan umum</h2>
+<details><summary>Bagaimana cara bayarnya?</summary><p>Cara bayar disepakati lewat chat dengan admin.</p></details>
+<details><summary>Apakah ada risiko?</summary><p>Ada. Penerbit game bisa melarang jual beli akun dan memblokir akun. Cek detail akun sebelum membayar.</p></details>
+</main>
+<footer class="wrap"><p>Ikuti kami:
+<a href="https://www.tiktok.com/@abenlionstore">TikTok</a> |
+<a href="https://www.instagram.com/abenlionstore">Instagram</a> |
+<a href="https://t.me/abensture">Telegram</a></p>Jual beli akun bisa melanggar aturan penerbit game dan berisiko diblokir. © abenlionstore</footer>
+<nav class="bar"><a href="#">Beranda</a><a href="#akun">Akun</a><a href="#jual">Jual</a><a href="https://wa.me/6282132289507">Chat</a></nav>
+<script>
+// ===== UBAH BAGIAN INI =====
+const WA = "6282132289507"; // nomor WhatsApp admin, awali 62
+const AKUN = [ // harga:0 tampil sebagai "Tanya admin"
+ {kode:"FF01",game:"Free Fire",judul:"Akun Free Fire",info:"Geser foto untuk melihat tampilan akun",harga:0,foto:["akun1.jpg","akun2.jpg","akun3.jpg"]}
+];
+// ===========================
+const $=id=>document.getElementById(id);
+const rp=n=>n?"Rp"+Number(n).toLocaleString("id-ID"):"Tanya admin";
+const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+[...new Set(AKUN.map(a=>a.game))].forEach(g=>$("game").add(new Option(g,g)));
+function tampil(){
+ const q=$("cari").value.toLowerCase(), g=$("game").value;
+ const hasil=AKUN.filter(a=>(!g||a.game===g)&&(a.game+a.judul+a.info).toLowerCase().includes(q));
+ if($("urut").value)hasil.sort((x,y)=>(x.harga-y.harga)*$("urut").value);
+ $("list").innerHTML=hasil.map(a=>`<article class="item ${a.terjual?"sold":""}">
+ <div class="foto">${(a.foto||[]).map((f,i)=>`<img src="${f}" alt="${a.judul}, foto ${i+1}">`).join("")}</div><p>${a.game} (${a.kode})</p><h3>${a.judul}</h3><p>${a.info}</p><div class="price">${rp(a.harga)}</div>
+ ${a.terjual?"<strong>Terjual</strong>":`<a class="btn" href="${wa(`Halo abenlionstore, saya mau beli akun ${a.kode} (${a.game}) harga ${rp(a.harga)}`)}">Beli lewat WhatsApp</a>`}
+ </article>`).join("")||"<p>Akun tidak ditemukan. Coba kata atau game lain.</p>";
+}
+$("cari").oninput=$("game").onchange=$("urut").onchange=tampil;
+$("form").onsubmit=e=>{e.preventDefault();
+ location.href=wa(`Halo, saya mau jual akun ${$("jg").value}\nDetail: ${$("jd").value}\nHarga: ${rp($("jh").value)}`)};
+tampil();
+</script>
+</body>
+</html>
